@@ -1,4 +1,4 @@
-[![Installation](https://i.imgur.com/OTJeEvI.gif)](https://i.imgur.com/OTJeEvI.gif)
+[![Installation](https://i.imgur.com/txwrzsr.gifv)](https://i.imgur.com/txwrzsr.gifv)
 
 ### Stable release
   - Open Kodi
