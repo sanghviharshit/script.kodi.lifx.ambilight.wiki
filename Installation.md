@@ -22,5 +22,3 @@
   - Restart Kodi and configure the add-on:
     - System -> Settings -> Add-ons -> Enabled add-ons -> Services -> Lifx Ambilight
     - Configure available settings.
-
-[![Analytics](https://ga-beacon.appspot.com/UA-83116503-1/script.kodi.lifx.ambilight/)](https://github.com/igrigorik/ga-beacon)
